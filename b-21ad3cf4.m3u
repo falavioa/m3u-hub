@@ -1,8 +1,24 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="10:30 - Feyenoord x Ajax" tvg-logo="http://lgfp.one/OWH0" group-title="0 · JOGOS DO DIA",10:30 - Feyenoord x Ajax
+http://ftspl26.com/live/falavioa/xu1577/312832.ts
+#EXTINF:-1 tvg-id="" tvg-name="11:00 - Itália x Espanha" tvg-logo="http://lgfp.one/OWG8" group-title="0 · JOGOS DO DIA",11:00 - Itália x Espanha
+http://ftspl26.com/live/falavioa/xu1577/312830.ts
+#EXTINF:-1 tvg-id="" tvg-name="12:15 - Deportivo La Coruña x Barcelona" tvg-logo="http://lgfp.one/OWH2" group-title="0 · JOGOS DO DIA",12:15 - Deportivo La Coruña x Barcelona
+http://ftspl26.com/live/falavioa/xu1577/312834.ts
+#EXTINF:-1 tvg-id="" tvg-name="13:30 - Arsenal x Manchester City" tvg-logo="http://lgfp.one/OWH4" group-title="0 · JOGOS DO DIA",13:30 - Arsenal x Manchester City
+http://ftspl26.com/live/falavioa/xu1577/312836.ts
+#EXTINF:-1 tvg-id="" tvg-name="15:30 - Borussia Dortmund x Bayer Leverkusen" tvg-logo="http://lgfp.one/OWH6" group-title="0 · JOGOS DO DIA",15:30 - Borussia Dortmund x Bayer Leverkusen
+http://ftspl26.com/live/falavioa/xu1577/312838.ts
 #EXTINF:-1 tvg-id="" tvg-name="16:00 - Coritiba x Flamengo" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",16:00 - Coritiba x Flamengo
 http://ftspl26.com/live/falavioa/xu1577/312848.ts
 #EXTINF:-1 tvg-id="" tvg-name="16:00 - Vitória x Santos" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",16:00 - Vitória x Santos
 http://ftspl26.com/live/falavioa/xu1577/312846.ts
+#EXTINF:-1 tvg-id="" tvg-name="16:45 - Como x Juventus" tvg-logo="http://lgfp.one/OWH8" group-title="0 · JOGOS DO DIA",16:45 - Como x Juventus
+http://ftspl26.com/live/falavioa/xu1577/312840.ts
+#EXTINF:-1 tvg-id="" tvg-name="16:45 - Lyon x Monaco" tvg-logo="http://lgfp.one/OWI0" group-title="0 · JOGOS DO DIA",16:45 - Lyon x Monaco
+http://ftspl26.com/live/falavioa/xu1577/312842.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:30 - Porto x Sporting" tvg-logo="http://lgfp.one/OWI2" group-title="0 · JOGOS DO DIA",17:30 - Porto x Sporting
+http://ftspl26.com/live/falavioa/xu1577/312844.ts
 #EXTINF:-1 tvg-id="" tvg-name="18:30 - Corinthians x Grêmio" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",18:30 - Corinthians x Grêmio
 http://ftspl26.com/live/falavioa/xu1577/312850.ts
 #EXTINF:-1 tvg-id="" tvg-name="18:30 - Internacional x RB Bragantino" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",18:30 - Internacional x RB Bragantino
