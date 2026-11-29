@@ -1,15 +1,15 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="16:00 - Coritiba x Flamengo" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",16:00 - Coritiba x Flamengo
+#EXTINF:-1 tvg-id="" tvg-name="16:00 - Coritiba x Flamengo" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",16:00 - Coritiba x Flamengo
 http://ftspl26.com/live/falavioa/xu1577/312848.ts
-#EXTINF:-1 tvg-id="" tvg-name="16:00 - Vitória x Santos" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",16:00 - Vitória x Santos
+#EXTINF:-1 tvg-id="" tvg-name="16:00 - Vitória x Santos" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",16:00 - Vitória x Santos
 http://ftspl26.com/live/falavioa/xu1577/312846.ts
-#EXTINF:-1 tvg-id="" tvg-name="18:30 - Corinthians x Grêmio" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",18:30 - Corinthians x Grêmio
+#EXTINF:-1 tvg-id="" tvg-name="18:30 - Corinthians x Grêmio" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",18:30 - Corinthians x Grêmio
 http://ftspl26.com/live/falavioa/xu1577/312850.ts
-#EXTINF:-1 tvg-id="" tvg-name="18:30 - Internacional x RB Bragantino" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",18:30 - Internacional x RB Bragantino
+#EXTINF:-1 tvg-id="" tvg-name="18:30 - Internacional x RB Bragantino" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",18:30 - Internacional x RB Bragantino
 http://ftspl26.com/live/falavioa/xu1577/312852.ts
-#EXTINF:-1 tvg-id="" tvg-name="18:30 - Mirassol x Athletico-PR" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",18:30 - Mirassol x Athletico-PR
+#EXTINF:-1 tvg-id="" tvg-name="18:30 - Mirassol x Athletico-PR" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",18:30 - Mirassol x Athletico-PR
 http://ftspl26.com/live/falavioa/xu1577/312854.ts
-#EXTINF:-1 tvg-id="" tvg-name="19:30 - Atlético-MG x Vasco" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",19:30 - Atlético-MG x Vasco
+#EXTINF:-1 tvg-id="" tvg-name="19:30 - Atlético-MG x Vasco" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",19:30 - Atlético-MG x Vasco
 http://ftspl26.com/live/falavioa/xu1577/312856.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
