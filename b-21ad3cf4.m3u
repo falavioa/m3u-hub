@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="Jogos de Hoje" tvg-logo="http://lgfp.one/NMY2" group-title="0 · JOGOS DO DIA",Jogos de Hoje
+http://ftspl26.com/live/falavioa/xu1577/300155.ts
 #EXTINF:-1 tvg-id="" tvg-name="00:00 - NBA Pelicans x Kings" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",00:00 - NBA Pelicans x Kings
 http://ftspl26.com/live/falavioa/xu1577/312850.ts
 #EXTINF:-1 tvg-id="" tvg-name="17:00 - Espanyol x Getafe" tvg-logo="http://lgfp.one/OWI5" group-title="0 · JOGOS DO DIA",17:00 - Espanyol x Getafe
@@ -53,7 +55,7 @@ http://ftspl26.com/live/falavioa/xu1577/47.ts
 http://ftspl26.com/live/falavioa/xu1577/329751.ts
 #EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV!" tvg-logo="http://lgfp.one/AGS" group-title="1 · ABERTOS",RedeTV!
 http://ftspl26.com/live/falavioa/xu1577/48.ts
-#EXTINF:-1 tvg-id="São.Paulo/SP..Gazeta.HD.br" tvg-name="TV Gazeta SP" tvg-logo="http://lgfp.one/AGT" group-title="1 · ABERTOS",TV Gazeta SP
+#EXTINF:-1 tvg-id="" tvg-name="TV Gazeta SP" tvg-logo="http://lgfp.one/AGT" group-title="1 · ABERTOS",TV Gazeta SP
 http://ftspl26.com/live/falavioa/xu1577/49.ts
 #EXTINF:-1 tvg-id="TV Câmara HD" tvg-name="TV Câmara" tvg-logo="http://lgfp.one/PNF1" group-title="1 · ABERTOS",TV Câmara
 http://ftspl26.com/live/falavioa/xu1577/320390.ts
@@ -65,7 +67,7 @@ http://ftspl26.com/live/falavioa/xu1577/358696.ts
 http://ftspl26.com/live/falavioa/xu1577/555.ts
 #EXTINF:-1 tvg-id="SporTV 2" tvg-name="SporTV 2" tvg-logo="http://lgfp.one/AYH" group-title="2 · ESPORTE",SporTV 2
 http://ftspl26.com/live/falavioa/xu1577/553.ts
-#EXTINF:-1 tvg-id="SporTV 3" tvg-name="SporTV 3" tvg-logo="http://lgfp.one/WGW" group-title="2 · ESPORTE",SporTV 3
+#EXTINF:-1 tvg-id="São.Paulo/SP..SporTV.3..br" tvg-name="SporTV 3" tvg-logo="http://lgfp.one/WGW" group-title="2 · ESPORTE",SporTV 3
 http://ftspl26.com/live/falavioa/xu1577/554.ts
 #EXTINF:-1 tvg-id="" tvg-name="SporTV 4" tvg-logo="http://lgfp.one/AYI" group-title="2 · ESPORTE",SporTV 4
 http://ftspl26.com/live/falavioa/xu1577/364301.ts
@@ -87,9 +89,9 @@ http://ftspl26.com/live/falavioa/xu1577/248.ts
 http://ftspl26.com/live/falavioa/xu1577/525.ts
 #EXTINF:-1 tvg-id="Premiere 3" tvg-name="Premiere 3" tvg-logo="http://lgfp.one/AXK" group-title="2 · ESPORTE",Premiere 3
 http://ftspl26.com/live/falavioa/xu1577/526.ts
-#EXTINF:-1 tvg-id="São.Paulo/SP..Premiere.4.br" tvg-name="Premiere 4" tvg-logo="http://lgfp.one/AXL" group-title="2 · ESPORTE",Premiere 4
+#EXTINF:-1 tvg-id="" tvg-name="Premiere 4" tvg-logo="http://lgfp.one/AXL" group-title="2 · ESPORTE",Premiere 4
 http://ftspl26.com/live/falavioa/xu1577/527.ts
-#EXTINF:-1 tvg-id="São.Paulo/SP..Premiere.5.br" tvg-name="Premiere 5" tvg-logo="http://lgfp.one/AXM" group-title="2 · ESPORTE",Premiere 5
+#EXTINF:-1 tvg-id="" tvg-name="Premiere 5" tvg-logo="http://lgfp.one/AXM" group-title="2 · ESPORTE",Premiere 5
 http://ftspl26.com/live/falavioa/xu1577/528.ts
 #EXTINF:-1 tvg-id="Premiere 6 HD" tvg-name="Premiere 6" tvg-logo="http://lgfp.one/AXN" group-title="2 · ESPORTE",Premiere 6
 http://ftspl26.com/live/falavioa/xu1577/529.ts
@@ -97,7 +99,7 @@ http://ftspl26.com/live/falavioa/xu1577/529.ts
 http://ftspl26.com/live/falavioa/xu1577/530.ts
 #EXTINF:-1 tvg-id="Premiere 8" tvg-name="Premiere 8" tvg-logo="http://lgfp.one/JYV1" group-title="2 · ESPORTE",Premiere 8
 http://ftspl26.com/live/falavioa/xu1577/329730.ts
-#EXTINF:-1 tvg-id="Premiere Clubes" tvg-name="Premiere Clubes" tvg-logo="http://lgfp.one/AXI" group-title="2 · ESPORTE",Premiere Clubes
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Premiere Clubes" tvg-logo="http://lgfp.one/AXI" group-title="2 · ESPORTE",Premiere Clubes
 http://ftspl26.com/live/falavioa/xu1577/524.ts
 #EXTINF:-1 tvg-id="" tvg-name="Premiere Mosaico" tvg-logo="http://lgfp.one/AXJ" group-title="2 · ESPORTE",Premiere Mosaico
 http://ftspl26.com/live/falavioa/xu1577/333838.ts
@@ -249,7 +251,7 @@ http://ftspl26.com/live/falavioa/xu1577/275.ts
 http://ftspl26.com/live/falavioa/xu1577/300930.ts
 #EXTINF:-1 tvg-id="A&E" tvg-name="A&E" tvg-logo="http://lgfp.one/APQ" group-title="4 · FILMES E SÉRIES",A&E
 http://ftspl26.com/live/falavioa/xu1577/293.ts
-#EXTINF:-1 tvg-id="truTV" tvg-name="TruTV" tvg-logo="http://lgfp.one/WEQ1" group-title="4 · FILMES E SÉRIES",TruTV
+#EXTINF:-1 tvg-id="TruTV" tvg-name="TruTV" tvg-logo="http://lgfp.one/WEQ1" group-title="4 · FILMES E SÉRIES",TruTV
 http://ftspl26.com/live/falavioa/xu1577/430971.ts
 #EXTINF:-1 tvg-id="Lifetime" tvg-name="Lifetime" tvg-logo="http://lgfp.one/APD" group-title="4 · FILMES E SÉRIES",Lifetime
 http://ftspl26.com/live/falavioa/xu1577/280.ts
@@ -391,7 +393,7 @@ http://ftspl26.com/live/falavioa/xu1577/64.ts
 http://ftspl26.com/live/falavioa/xu1577/330696.ts
 #EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV! (alt)" tvg-logo="http://lgfp.one/VAZ" group-title="HUB",RedeTV! (alt)
 http://ftspl26.com/live/falavioa/xu1577/30180.ts
-#EXTINF:-1 tvg-id="São.Paulo/SP..Gazeta.HD.br" tvg-name="TV Gazeta SP (alt)" tvg-logo="http://lgfp.one/ONU" group-title="HUB",TV Gazeta SP (alt)
+#EXTINF:-1 tvg-id="" tvg-name="TV Gazeta SP (alt)" tvg-logo="http://lgfp.one/ONU" group-title="HUB",TV Gazeta SP (alt)
 http://ftspl26.com/live/falavioa/xu1577/30189.ts
 #EXTINF:-1 tvg-id="TV Câmara HD" tvg-name="TV Câmara (alt)" tvg-logo="http://lgfp.one/PNF0" group-title="HUB",TV Câmara (alt)
 http://ftspl26.com/live/falavioa/xu1577/320389.ts
@@ -399,7 +401,7 @@ http://ftspl26.com/live/falavioa/xu1577/320389.ts
 http://ftspl26.com/live/falavioa/xu1577/30293.ts
 #EXTINF:-1 tvg-id="SporTV 2" tvg-name="SporTV 2 (alt)" tvg-logo="http://lgfp.one/WHV" group-title="HUB",SporTV 2 (alt)
 http://ftspl26.com/live/falavioa/xu1577/30291.ts
-#EXTINF:-1 tvg-id="SporTV 3" tvg-name="SporTV 3 (alt)" tvg-logo="http://lgfp.one/WHW" group-title="HUB",SporTV 3 (alt)
+#EXTINF:-1 tvg-id="São.Paulo/SP..SporTV.3..br" tvg-name="SporTV 3 (alt)" tvg-logo="http://lgfp.one/WHW" group-title="HUB",SporTV 3 (alt)
 http://ftspl26.com/live/falavioa/xu1577/30292.ts
 #EXTINF:-1 tvg-id="" tvg-name="SporTV 4 (alt)" tvg-logo="http://lgfp.one/AYI" group-title="HUB",SporTV 4 (alt)
 http://ftspl26.com/live/falavioa/xu1577/376353.ts
@@ -419,9 +421,9 @@ http://ftspl26.com/live/falavioa/xu1577/330699.ts
 http://ftspl26.com/live/falavioa/xu1577/30284.ts
 #EXTINF:-1 tvg-id="Premiere 3" tvg-name="Premiere 3 (alt)" tvg-logo="http://lgfp.one/VSY" group-title="HUB",Premiere 3 (alt)
 http://ftspl26.com/live/falavioa/xu1577/30285.ts
-#EXTINF:-1 tvg-id="São.Paulo/SP..Premiere.4.br" tvg-name="Premiere 4 (alt)" tvg-logo="http://lgfp.one/VTB" group-title="HUB",Premiere 4 (alt)
+#EXTINF:-1 tvg-id="" tvg-name="Premiere 4 (alt)" tvg-logo="http://lgfp.one/VTB" group-title="HUB",Premiere 4 (alt)
 http://ftspl26.com/live/falavioa/xu1577/30288.ts
-#EXTINF:-1 tvg-id="São.Paulo/SP..Premiere.5.br" tvg-name="Premiere 5 (alt)" tvg-logo="http://lgfp.one/VSZ" group-title="HUB",Premiere 5 (alt)
+#EXTINF:-1 tvg-id="" tvg-name="Premiere 5 (alt)" tvg-logo="http://lgfp.one/VSZ" group-title="HUB",Premiere 5 (alt)
 http://ftspl26.com/live/falavioa/xu1577/30286.ts
 #EXTINF:-1 tvg-id="Premiere 6 HD" tvg-name="Premiere 6 (alt)" tvg-logo="http://lgfp.one/VTC" group-title="HUB",Premiere 6 (alt)
 http://ftspl26.com/live/falavioa/xu1577/30289.ts
@@ -429,7 +431,7 @@ http://ftspl26.com/live/falavioa/xu1577/30289.ts
 http://ftspl26.com/live/falavioa/xu1577/30290.ts
 #EXTINF:-1 tvg-id="Premiere 8" tvg-name="Premiere 8 (alt)" tvg-logo="http://lgfp.one/JYV1" group-title="HUB",Premiere 8 (alt)
 http://ftspl26.com/live/falavioa/xu1577/329731.ts
-#EXTINF:-1 tvg-id="Premiere Clubes" tvg-name="Premiere Clubes (alt)" tvg-logo="http://lgfp.one/VTA" group-title="HUB",Premiere Clubes (alt)
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-name="Premiere Clubes (alt)" tvg-logo="http://lgfp.one/VTA" group-title="HUB",Premiere Clubes (alt)
 http://ftspl26.com/live/falavioa/xu1577/30287.ts
 #EXTINF:-1 tvg-id="Combate" tvg-name="Combate (alt)" tvg-logo="http://lgfp.one/WJZ" group-title="HUB",Combate (alt)
 http://ftspl26.com/live/falavioa/xu1577/30276.ts
