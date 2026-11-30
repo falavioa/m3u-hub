@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Lecce x Atalanta" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Lecce x Atalanta
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
 #EXTINF:-1 tvg-id="" tvg-name="Cagliari x Milan" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Cagliari x Milan
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
 # lista curada US/UK/LATAM — gerada em 30/11/2026 07:01
