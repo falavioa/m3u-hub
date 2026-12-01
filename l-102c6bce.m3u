@@ -1,8 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Inter x Genoa" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Inter x Genoa
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
-#EXTINF:-1 tvg-id="" tvg-name="Canada x Mexico" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Canada x Mexico
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
 #EXTINF:-1 tvg-id="" tvg-name="Club Sando FC x Violette AC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Club Sando FC x Violette AC
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
 #EXTINF:-1 tvg-id="" tvg-name="Portmore United FC x Mount Pleasant FA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Portmore United FC x Mount Pleasant FA
