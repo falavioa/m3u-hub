@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Jogos de Hoje" tvg-logo="http://lgfp.one/NMY2" group-title="0 · JOGOS DO DIA",Jogos de Hoje
-http://ftspl26.com/live/falavioa/xu1577/300155.ts
 #EXTINF:-1 tvg-id="" tvg-name="07:00 - Jeonbuk x Gamba Osaka" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",07:00 - Jeonbuk x Gamba Osaka
 http://ftspl26.com/live/falavioa/xu1577/312854.ts
 #EXTINF:-1 tvg-id="" tvg-name="21:30 - Athletico-PR x São Paulo" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",21:30 - Athletico-PR x São Paulo
