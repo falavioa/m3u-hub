@@ -1,7 +1,49 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="07:00 - Jeonbuk x Gamba Osaka" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",07:00 - Jeonbuk x Gamba Osaka
+#EXTINF:-1 tvg-id="" tvg-name="14:00 - Bayer Leverkusen x RB Leipzig" tvg-logo="http://lgfp.one/OWF8" group-title="0 · JOGOS DO DIA",14:00 - Bayer Leverkusen x RB Leipzig
+http://ftspl26.com/live/falavioa/xu1577/312820.ts
+#EXTINF:-1 tvg-id="" tvg-name="15:00 - Real Sociedad x Real Madrid" tvg-logo="http://lgfp.one/OWG0" group-title="0 · JOGOS DO DIA",15:00 - Real Sociedad x Real Madrid
+http://ftspl26.com/live/falavioa/xu1577/312822.ts
+#EXTINF:-1 tvg-id="" tvg-name="16:45 - Eintracht Frankfurt x Borussia Dortmund" tvg-logo="http://lgfp.one/OWG2" group-title="0 · JOGOS DO DIA",16:45 - Eintracht Frankfurt x Borussia Dortmund
+http://ftspl26.com/live/falavioa/xu1577/312824.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:15 - Newcastle United x Manchester United" tvg-logo="http://lgfp.one/OWG4" group-title="0 · JOGOS DO DIA",17:15 - Newcastle United x Manchester United
+http://ftspl26.com/live/falavioa/xu1577/312826.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:30 - Barcelona x Atlético de Madrid" tvg-logo="http://lgfp.one/OWG6" group-title="0 · JOGOS DO DIA",17:30 - Barcelona x Atlético de Madrid
+http://ftspl26.com/live/falavioa/xu1577/312828.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 - NBA Grizzlies x Pistons" tvg-logo="http://lgfp.one/OWG8" group-title="0 · JOGOS DO DIA",21:00 - NBA Grizzlies x Pistons
+http://ftspl26.com/live/falavioa/xu1577/312830.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 - NBA Nuggets x 76ers" tvg-logo="http://lgfp.one/OWG7" group-title="0 · JOGOS DO DIA",21:00 - NBA Nuggets x 76ers
+http://ftspl26.com/live/falavioa/xu1577/312829.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Athletico-PR x São Paulo" tvg-logo="http://lgfp.one/OWI9" group-title="0 · JOGOS DO DIA",21:30 - Athletico-PR x São Paulo
+http://ftspl26.com/live/falavioa/xu1577/312851.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Bahia x Atlético-MG" tvg-logo="http://lgfp.one/OWH3" group-title="0 · JOGOS DO DIA",21:30 - Bahia x Atlético-MG
+http://ftspl26.com/live/falavioa/xu1577/312835.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Cruzeiro x Internacional" tvg-logo="http://lgfp.one/OWH7" group-title="0 · JOGOS DO DIA",21:30 - Cruzeiro x Internacional
+http://ftspl26.com/live/falavioa/xu1577/312839.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Flamengo x Chapecoense" tvg-logo="http://lgfp.one/OWI7" group-title="0 · JOGOS DO DIA",21:30 - Flamengo x Chapecoense
+http://ftspl26.com/live/falavioa/xu1577/312849.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Grêmio x Mirassol" tvg-logo="http://lgfp.one/OWH5" group-title="0 · JOGOS DO DIA",21:30 - Grêmio x Mirassol
+http://ftspl26.com/live/falavioa/xu1577/312837.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - NBA Hornets x Celtics" tvg-logo="http://lgfp.one/OWG9" group-title="0 · JOGOS DO DIA",21:30 - NBA Hornets x Celtics
+http://ftspl26.com/live/falavioa/xu1577/312831.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Palmeiras x Coritiba" tvg-logo="http://lgfp.one/OWI1" group-title="0 · JOGOS DO DIA",21:30 - Palmeiras x Coritiba
+http://ftspl26.com/live/falavioa/xu1577/312843.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Red Bull Bragantino x Fluminense" tvg-logo="http://lgfp.one/OWH9" group-title="0 · JOGOS DO DIA",21:30 - Red Bull Bragantino x Fluminense
+http://ftspl26.com/live/falavioa/xu1577/312841.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Remo x Corinthians" tvg-logo="http://lgfp.one/OWH1" group-title="0 · JOGOS DO DIA",21:30 - Remo x Corinthians
+http://ftspl26.com/live/falavioa/xu1577/312833.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Santos x Botafogo" tvg-logo="http://lgfp.one/OWI3" group-title="0 · JOGOS DO DIA",21:30 - Santos x Botafogo
+http://ftspl26.com/live/falavioa/xu1577/312845.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - Vasco x Vitória" tvg-logo="http://lgfp.one/OWI5" group-title="0 · JOGOS DO DIA",21:30 - Vasco x Vitória
+http://ftspl26.com/live/falavioa/xu1577/312847.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Knicks x Bucks" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",22:00 - NBA Knicks x Bucks
 http://ftspl26.com/live/falavioa/xu1577/312854.ts
-#EXTINF:-1 tvg-id="" tvg-name="21:30 - Athletico-PR x São Paulo" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",21:30 - Athletico-PR x São Paulo
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Lakers x Pelicans" tvg-logo="http://lgfp.one/OWJ1" group-title="0 · JOGOS DO DIA",22:00 - NBA Lakers x Pelicans
+http://ftspl26.com/live/falavioa/xu1577/312853.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Magic x Mavericks" tvg-logo="http://lgfp.one/OWJ3" group-title="0 · JOGOS DO DIA",22:00 - NBA Magic x Mavericks
+http://ftspl26.com/live/falavioa/xu1577/312855.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Nets x Thunder" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",22:00 - NBA Nets x Thunder
+http://ftspl26.com/live/falavioa/xu1577/312852.ts
+#EXTINF:-1 tvg-id="" tvg-name="23:00 - NBA Kings x Suns" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",23:00 - NBA Kings x Suns
 http://ftspl26.com/live/falavioa/xu1577/312856.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
