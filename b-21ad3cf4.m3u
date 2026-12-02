@@ -1,6 +1,22 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Jogos OFF" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",Jogos OFF
+#EXTINF:-1 tvg-id="" tvg-name="00:00 - Utah Jazz x Golden State Warriors" tvg-logo="http://lgfp.one/OWJ3" group-title="0 · JOGOS DO DIA",00:00 - Utah Jazz x Golden State Warriors
+http://ftspl26.com/live/falavioa/xu1577/312855.ts
+#EXTINF:-1 tvg-id="" tvg-name="01:00 - Minnesota Timberwolves x Portland Trail Blazers" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",01:00 - Minnesota Timberwolves x Portland Trail Blazers
 http://ftspl26.com/live/falavioa/xu1577/312856.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 — Indiana Pacers x Cleveland Cavaliers" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",21:00 — Indiana Pacers x Cleveland Cavaliers
+http://ftspl26.com/live/falavioa/xu1577/312850.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 — Memphis Grizzlies x Philadelphia 76ers" tvg-logo="http://lgfp.one/OWI7" group-title="0 · JOGOS DO DIA",21:00 — Memphis Grizzlies x Philadelphia 76ers
+http://ftspl26.com/live/falavioa/xu1577/312849.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 — Atlanta Hawks x Miami Heat" tvg-logo="http://lgfp.one/OWI9" group-title="0 · JOGOS DO DIA",21:30 — Atlanta Hawks x Miami Heat
+http://ftspl26.com/live/falavioa/xu1577/312851.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 — New York Knicks x Chicago Bulls" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",22:00 — New York Knicks x Chicago Bulls
+http://ftspl26.com/live/falavioa/xu1577/312852.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:30 — Toronto Raptors x Houston Rockets" tvg-logo="http://lgfp.one/OWJ1" group-title="0 · JOGOS DO DIA",22:30 — Toronto Raptors x Houston Rockets
+http://ftspl26.com/live/falavioa/xu1577/312853.ts
+#EXTINF:-1 tvg-id="" tvg-name="23:00 — Los Angeles Clippers x Phoenix Suns" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",23:00 — Los Angeles Clippers x Phoenix Suns
+http://ftspl26.com/live/falavioa/xu1577/312854.ts
+#EXTINF:-1 tvg-id="" tvg-name="Jogos OFF" tvg-logo="http://lgfp.one/OWI5" group-title="0 · JOGOS DO DIA",Jogos OFF
+http://ftspl26.com/live/falavioa/xu1577/312847.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
