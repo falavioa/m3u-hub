@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Bologna x Roma" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Bologna x Roma
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
 #EXTINF:-1 tvg-id="" tvg-name="Sheffield United x West Ham United" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Sheffield United x West Ham United
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113616.ts
 #EXTINF:-1 tvg-id="" tvg-name="Sheffield United x West Ham United [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Sheffield United x West Ham United [clube]
