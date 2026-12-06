@@ -1,6 +1,22 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Jogos de Hoje" tvg-logo="http://lgfp.one/NMY2" group-title="0 · JOGOS DO DIA",Jogos de Hoje
-http://ftspl26.com/live/falavioa/xu1577/300155.ts
+#EXTINF:-1 tvg-id="" tvg-name="11:00 - Newcastle x Sunderland" tvg-logo="http://lgfp.one/OWI0" group-title="0 · JOGOS DO DIA",11:00 - Newcastle x Sunderland
+http://ftspl26.com/live/falavioa/xu1577/312842.ts
+#EXTINF:-1 tvg-id="" tvg-name="11:00 - Troyes x Lyon" tvg-logo="http://lgfp.one/OWH8" group-title="0 · JOGOS DO DIA",11:00 - Troyes x Lyon
+http://ftspl26.com/live/falavioa/xu1577/312840.ts
+#EXTINF:-1 tvg-id="" tvg-name="12:15 - Athletic Bilbao x Real Madrid" tvg-logo="http://lgfp.one/OWI2" group-title="0 · JOGOS DO DIA",12:15 - Athletic Bilbao x Real Madrid
+http://ftspl26.com/live/falavioa/xu1577/312844.ts
+#EXTINF:-1 tvg-id="" tvg-name="13:30 - Tottenham x Arsenal" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",13:30 - Tottenham x Arsenal
+http://ftspl26.com/live/falavioa/xu1577/312846.ts
+#EXTINF:-1 tvg-id="" tvg-name="14:00 - Juventus x Udinese" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",14:00 - Juventus x Udinese
+http://ftspl26.com/live/falavioa/xu1577/312848.ts
+#EXTINF:-1 tvg-id="" tvg-name="16:00 - Grêmio x Palmeiras" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",16:00 - Grêmio x Palmeiras
+http://ftspl26.com/live/falavioa/xu1577/312856.ts
+#EXTINF:-1 tvg-id="" tvg-name="16:45 - Milan x Parma" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",16:45 - Milan x Parma
+http://ftspl26.com/live/falavioa/xu1577/312852.ts
+#EXTINF:-1 tvg-id="" tvg-name="16:45 - Olympique de Marseille x Nice" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",16:45 - Olympique de Marseille x Nice
+http://ftspl26.com/live/falavioa/xu1577/312850.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:00 - Atlético de Madrid x Betis" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",17:00 - Atlético de Madrid x Betis
+http://ftspl26.com/live/falavioa/xu1577/312854.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
