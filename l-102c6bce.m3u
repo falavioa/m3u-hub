@@ -29,14 +29,14 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/993051.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025271.ts
 #EXTINF:-1 tvg-id="" tvg-name="Roma x Sporting CP [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Roma x Sporting CP [PPV]
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/993050.ts
-#EXTINF:-1 tvg-id="" tvg-name="AEK Athens x Galatasaray" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",AEK Athens x Galatasaray
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501728.ts
 #EXTINF:-1 tvg-id="" tvg-name="Wrexham x Charlton Athletic" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wrexham x Charlton Athletic
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113624.ts
+#EXTINF:-1 tvg-id="" tvg-name="Wrexham x Charlton Athletic [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wrexham x Charlton Athletic [clube]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113607.ts
 #EXTINF:-1 tvg-id="" tvg-name="Queens Park Rangers x Wolves" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Queens Park Rangers x Wolves
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113615.ts
 #EXTINF:-1 tvg-id="" tvg-name="West Ham United x Middlesbrough" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",West Ham United x Middlesbrough
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113622.ts
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113610.ts
 # lista curada US/UK/LATAM — gerada em 08/12/2026 07:01
 #EXTINF:-1 tvg-id="CBSSportsNetwork.us12" tvg-name="CBS Sports Network" tvg-chno="1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="1 · TOP",CBS Sports Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162087.ts
