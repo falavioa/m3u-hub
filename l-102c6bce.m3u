@@ -1,12 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Viking x Feyenoord" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Viking x Feyenoord
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
-#EXTINF:-1 tvg-id="" tvg-name="Viking x Feyenoord [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Viking x Feyenoord [PPV]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025280.ts
-#EXTINF:-1 tvg-id="" tvg-name="Villarreal x Sabah" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Villarreal x Sabah
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
-#EXTINF:-1 tvg-id="" tvg-name="Villarreal x Sabah [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Villarreal x Sabah [PPV]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025279.ts
 #EXTINF:-1 tvg-id="" tvg-name="Barcelona x Man City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Barcelona x Man City
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
 #EXTINF:-1 tvg-id="" tvg-name="Man United x RB Leipzig" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Man United x RB Leipzig
@@ -29,6 +21,10 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/993051.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025271.ts
 #EXTINF:-1 tvg-id="" tvg-name="Roma x Sporting CP [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Roma x Sporting CP [PPV]
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/993050.ts
+#EXTINF:-1 tvg-id="" tvg-name="AEK Athens x Galatasaray" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",AEK Athens x Galatasaray
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025277.ts
+#EXTINF:-1 tvg-id="" tvg-name="AEK Athens x Galatasaray [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",AEK Athens x Galatasaray [PPV]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/993056.ts
 #EXTINF:-1 tvg-id="" tvg-name="Wrexham x Charlton Athletic" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wrexham x Charlton Athletic
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113624.ts
 #EXTINF:-1 tvg-id="" tvg-name="Wrexham x Charlton Athletic [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wrexham x Charlton Athletic [clube]
