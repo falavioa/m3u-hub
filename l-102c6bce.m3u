@@ -1,5 +1,27 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-# lista curada US/UK/LATAM — gerada em 09/12/2026 09:48
+# lista curada US/UK/LATAM — gerada em 09/12/2026 09:55
+#EXTINF:-1 tvg-id="" tvg-name="Arsenal x Real Madrid [TNT Sports 1]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9672.png?83895" group-title="0 · JOGOS DO DIA",Arsenal x Real Madrid [TNT Sports 1]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527617.ts
+#EXTINF:-1 tvg-id="" tvg-name="Dortmund x Inter" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Dortmund x Inter
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501731.ts
+#EXTINF:-1 tvg-id="" tvg-name="LASK x Fenerbahçe" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",LASK x Fenerbahçe
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501729.ts
+#EXTINF:-1 tvg-id="" tvg-name="Lens x Bodø Glimt" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Lens x Bodø Glimt
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501730.ts
+#EXTINF:-1 tvg-id="" tvg-name="Lincoln City x Stoke City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Lincoln City x Stoke City
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113609.ts
+#EXTINF:-1 tvg-id="" tvg-name="Liverpool x Porto [TNT Sports 2]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6400.png?12810" group-title="0 · JOGOS DO DIA",Liverpool x Porto [TNT Sports 2]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527615.ts
+#EXTINF:-1 tvg-id="" tvg-name="PSV x Atlético Madrid" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",PSV x Atlético Madrid
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501732.ts
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis x Como [US - TUDN]" tvg-logo="http://picons.cmshulk.com/picons/552870.png" group-title="0 · JOGOS DO DIA",Real Betis x Como [US - TUDN]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2095510.ts
+#EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava x Shakhtar Donetsk [ESPN 2]" tvg-logo="http://picons.cmshulk.com/picons/552834.png" group-title="0 · JOGOS DO DIA",Slovan Bratislava x Shakhtar Donetsk [ESPN 2]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2095581.ts
+#EXTINF:-1 tvg-id="" tvg-name="Southampton x Burnley" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Southampton x Burnley
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113617.ts
+#EXTINF:-1 tvg-id="" tvg-name="Stuttgart x Lille" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Stuttgart x Lille
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501728.ts
 #EXTINF:-1 tvg-id="CBSSportsNetwork.us12" tvg-name="CBS Sports Network" tvg-chno="1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="1 · TOP",CBS Sports Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162087.ts
 #EXTINF:-1 tvg-id="DSportsColombiaHD(SPOCOHD).co" tvg-name="Directv Sports" tvg-chno="2" tvg-logo="http://picons.cmshulk.com/picons/logos/DirecTV_Sports_HD.png" group-title="1 · TOP",Directv Sports
@@ -80,7 +102,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527635.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527623.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118887" tvg-name="Sky Sports Mix" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12262.jpg?14409" group-title="3 · ESPORTE UK",Sky Sports Mix
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527621.ts
-#EXTINF:-1 tvg-id="monepg.sky-sports.118878" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="3 · ESPORTE UK",Sky Sports News
+#EXTINF:-1 tvg-id="monepg.tv-guide.118722" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="3 · ESPORTE UK",Sky Sports News
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290243.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118888" tvg-name="Sky Sports Plus" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7872.jpg?68905" group-title="3 · ESPORTE UK",Sky Sports Plus
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290231.ts
@@ -266,7 +288,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163021.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162980.ts
 #EXTINF:-1 tvg-id="monepg.tv-guide.118716" tvg-name="History" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="7 · ENTRETENIMENTO",History
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162975.ts
-#EXTINF:-1 tvg-id="monepg.tv-guide.118659" tvg-name="ITV1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12019.jpg?8392" group-title="7 · ENTRETENIMENTO",ITV1
+#EXTINF:-1 tvg-id="monepg.itvx.119079" tvg-name="ITV1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12019.jpg?8392" group-title="7 · ENTRETENIMENTO",ITV1
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162104.ts
 #EXTINF:-1 tvg-id="monepg.itvx.119080" tvg-name="ITV2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12020.jpg?96832" group-title="7 · ENTRETENIMENTO",ITV2
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162106.ts
@@ -552,20 +574,16 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162860.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113584.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · 17" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · 17
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113583.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Altrincham x Wealdstone" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Altrincham x Wealdstone
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113596.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Boreham Wood x Aldershot" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Boreham Wood x Aldershot
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Aldershot x Altrincham" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Aldershot x Altrincham
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113595.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Boreham Wood x Sutton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Boreham Wood x Sutton
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113599.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Boston x Scunthorpe" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Boston x Scunthorpe
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113587.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Brackley x Hereford" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Brackley x Hereford
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113594.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Carlisle x Tamworth" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Carlisle x Tamworth
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113591.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Dagenham & Redbridge x Tonbridge" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Dagenham & Redbridge x Tonbridge
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113589.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Eastleigh x Yeovil" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Eastleigh x Yeovil
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113595.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Dagenham & Redbridge x Dorking" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Dagenham & Redbridge x Dorking
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113588.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Eastleigh x Hornchurch" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Eastleigh x Hornchurch
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113597.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Event 18" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Event 18
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113582.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Event 19" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Event 19
@@ -608,22 +626,26 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113564.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113563.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Event 38" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Event 38
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113562.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Forest Green x Southend" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Forest Green x Southend
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113590.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Harrogate x Kidderminster" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Harrogate x Kidderminster
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113598.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Hartlepool x Solihull Moors" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Hartlepool x Solihull Moors
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113597.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Hornchurch x Sutton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Hornchurch x Sutton
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Harrogate x Woking" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Harrogate x Woking
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113592.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Hartlepool x Forest Green" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Hartlepool x Forest Green
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113593.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Kings Lynn x Radcliffe" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Kings Lynn x Radcliffe
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113588.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Hereford x Buxton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Hereford x Buxton
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113590.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Horsham x Torquay" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Horsham x Torquay
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113589.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Kidderminster x Carlisle" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Kidderminster x Carlisle
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113594.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Maidstone United x Ebbsfleet United" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Maidstone United x Ebbsfleet United
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113586.ts
 #EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Morecambe x Darlington" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Morecambe x Darlington
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113585.ts
-#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Woking x Worthing" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Woking x Worthing
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113592.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Solihull Moors x Worthing" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Solihull Moors x Worthing
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113596.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · South Shields x Scarborough" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · South Shields x Scarborough
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113591.ts
+#EXTINF:-1 tvg-id="" tvg-name="NATIONAL LEAGUE · Southend x Boston" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13721.png?ver=31020" group-title="HUB",NATIONAL LEAGUE · Southend x Boston
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113598.ts
 #EXTINF:-1 tvg-id="NBAtv.us12" tvg-name="NBA TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",NBA TV
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162833.ts
 #EXTINF:-1 tvg-id="NFLNetwork.us12" tvg-name="NFL Network" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",NFL Network
@@ -692,7 +714,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527623.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527639.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118887" tvg-name="Sky Sports Mix" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12262.jpg?14409" group-title="HUB",Sky Sports Mix
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527621.ts
-#EXTINF:-1 tvg-id="monepg.sky-sports.118878" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="HUB",Sky Sports News
+#EXTINF:-1 tvg-id="monepg.tv-guide.118722" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="HUB",Sky Sports News
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290243.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118888" tvg-name="Sky Sports Plus" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7872.jpg?68905" group-title="HUB",Sky Sports Plus
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290231.ts
@@ -942,7 +964,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290234.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290241.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118887" tvg-name="Sky Sports Mix (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12262.jpg?14889" group-title="BACKUP",Sky Sports Mix (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290238.ts
-#EXTINF:-1 tvg-id="monepg.sky-sports.118878" tvg-name="Sky Sports News (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?36647" group-title="BACKUP",Sky Sports News (ALT)
+#EXTINF:-1 tvg-id="monepg.tv-guide.118722" tvg-name="Sky Sports News (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?36647" group-title="BACKUP",Sky Sports News (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/588037.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118888" tvg-name="Sky Sports Plus (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7872.jpg?50086" group-title="BACKUP",Sky Sports Plus (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/588042.ts
