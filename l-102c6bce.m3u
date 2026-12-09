@@ -1,8 +1,12 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
 #EXTINF:-1 tvg-id="" tvg-name="Real Betis x Como" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Real Betis x Como
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
+#EXTINF:-1 tvg-id="" tvg-name="Real Betis x Como [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Real Betis x Como [PPV]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025280.ts
 #EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava x Shakhtar Donetsk" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Slovan Bratislava x Shakhtar Donetsk
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
+#EXTINF:-1 tvg-id="" tvg-name="Slovan Bratislava x Shakhtar Donetsk [PPV]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13347.jpg?ver=18026" group-title="0 · JOGOS DO DIA",Slovan Bratislava x Shakhtar Donetsk [PPV]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1025279.ts
 #EXTINF:-1 tvg-id="" tvg-name="Arsenal x Real Madrid" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Arsenal x Real Madrid
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
 #EXTINF:-1 tvg-id="" tvg-name="Liverpool x Porto" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Liverpool x Porto
