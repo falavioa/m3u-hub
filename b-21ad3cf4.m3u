@@ -1,26 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="13:00 - Al-Rayyan x Al-Taawon" tvg-logo="http://lgfp.one/OWH4" group-title="0 · JOGOS DO DIA",13:00 - Al-Rayyan x Al-Taawon
-http://ftspl26.com/live/falavioa/xu1577/312836.ts
-#EXTINF:-1 tvg-id="" tvg-name="14:00 - Palmeiras x Toluca" tvg-logo="http://lgfp.one/OWH6" group-title="0 · JOGOS DO DIA",14:00 - Palmeiras x Toluca
-http://ftspl26.com/live/falavioa/xu1577/312838.ts
-#EXTINF:-1 tvg-id="" tvg-name="14:45 - Betis x Como" tvg-logo="http://lgfp.one/OWI0" group-title="0 · JOGOS DO DIA",14:45 - Betis x Como
-http://ftspl26.com/live/falavioa/xu1577/312842.ts
-#EXTINF:-1 tvg-id="" tvg-name="14:45 - Slovan Bratislava x Shakhtar Donetsk" tvg-logo="http://lgfp.one/OWH8" group-title="0 · JOGOS DO DIA",14:45 - Slovan Bratislava x Shakhtar Donetsk
-http://ftspl26.com/live/falavioa/xu1577/312840.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Arsenal x Real Madrid" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",17:00 - Arsenal x Real Madrid
-http://ftspl26.com/live/falavioa/xu1577/312852.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Borussia Dortmund x Inter de Milão" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",17:00 - Borussia Dortmund x Inter de Milão
-http://ftspl26.com/live/falavioa/xu1577/312850.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Lask Linz x Fenerbahçe" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",17:00 - Lask Linz x Fenerbahçe
-http://ftspl26.com/live/falavioa/xu1577/312848.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Lens x Bodo-Glimt" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",17:00 - Lens x Bodo-Glimt
-http://ftspl26.com/live/falavioa/xu1577/312846.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Liverpool x Porto" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",17:00 - Liverpool x Porto
-http://ftspl26.com/live/falavioa/xu1577/312856.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - PSV x Atlético de Madrid" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",17:00 - PSV x Atlético de Madrid
-http://ftspl26.com/live/falavioa/xu1577/312854.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Stuttgart x Lille" tvg-logo="http://lgfp.one/OWI2" group-title="0 · JOGOS DO DIA",17:00 - Stuttgart x Lille
-http://ftspl26.com/live/falavioa/xu1577/312844.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
