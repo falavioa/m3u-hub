@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-# lista curada US/UK/LATAM — gerada em 09/12/2026 09:55
+# lista curada US/UK/LATAM — gerada em 10/12/2026 07:02
 #EXTINF:-1 tvg-id="CBSSportsNetwork.us12" tvg-name="CBS Sports Network" tvg-chno="1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="1 · TOP",CBS Sports Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162087.ts
 #EXTINF:-1 tvg-id="DSportsColombiaHD(SPOCOHD).co" tvg-name="Directv Sports" tvg-chno="2" tvg-logo="http://picons.cmshulk.com/picons/logos/DirecTV_Sports_HD.png" group-title="1 · TOP",Directv Sports
@@ -12,7 +12,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163093.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163094.ts
 #EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX Sports" tvg-chno="6" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="1 · TOP",FOX Sports
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162004.ts
-#EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FOX Sports 1" tvg-chno="7" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="1 · TOP",FOX Sports 1
+#EXTINF:-1 tvg-id="FoxSports1.us12" tvg-name="FOX Sports 1" tvg-chno="7" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="1 · TOP",FOX Sports 1
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163036.ts
 #EXTINF:-1 tvg-id="MLBNetwork.us12" tvg-name="MLB Network" tvg-chno="8" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="1 · TOP",MLB Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162860.ts
@@ -38,11 +38,11 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162553.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163333.ts
 #EXTINF:-1 tvg-id="BigTen.us12" tvg-name="Big Ten Network" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",Big Ten Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163246.ts
-#EXTINF:-1 tvg-id="espnnews.us" tvg-name="ESPN News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",ESPN News
+#EXTINF:-1 tvg-id="ESPNEWS.us12" tvg-name="ESPN News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",ESPN News
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163092.ts
 #EXTINF:-1 tvg-id="ESPNU.us12" tvg-name="ESPN U" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",ESPN U
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163091.ts
-#EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FOX Sports 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",FOX Sports 2
+#EXTINF:-1 tvg-id="FoxSports2.us12" tvg-name="FOX Sports 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",FOX Sports 2
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163035.ts
 #EXTINF:-1 tvg-id="fightnetwork.ca" tvg-name="Fight Network" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="2 · ESPORTE US",Fight Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162010.ts
@@ -56,9 +56,9 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162812.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162703.ts
 #EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",SportsGrid
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162676.ts
-#EXTINF:-1 tvg-id="Stadium.us12" tvg-name="Stadium" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="2 · ESPORTE US",Stadium
+#EXTINF:-1 tvg-id="stadium.us" tvg-name="Stadium" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="2 · ESPORTE US",Stadium
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1536445.ts
-#EXTINF:-1 tvg-id="TennisChannel.us12" tvg-name="Tennis Channel" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",Tennis Channel
+#EXTINF:-1 tvg-id="TennisChannelHD(TENISHD).us1" tvg-name="Tennis Channel" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",Tennis Channel
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162616.ts
 #EXTINF:-1 tvg-id="beINSports.us12" tvg-name="beIN Sports" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="2 · ESPORTE US",beIN Sports
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163264.ts
@@ -80,7 +80,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527635.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527623.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118887" tvg-name="Sky Sports Mix" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12262.jpg?14409" group-title="3 · ESPORTE UK",Sky Sports Mix
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527621.ts
-#EXTINF:-1 tvg-id="monepg.tv-guide.118722" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="3 · ESPORTE UK",Sky Sports News
+#EXTINF:-1 tvg-id="monepg.sky-sports.118878" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="3 · ESPORTE UK",Sky Sports News
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290243.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118888" tvg-name="Sky Sports Plus" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7872.jpg?68905" group-title="3 · ESPORTE UK",Sky Sports Plus
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290231.ts
@@ -196,7 +196,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162694.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162691.ts
 #EXTINF:-1 tvg-id="monepg.tv-guide.118706" tvg-name="Sky Atlantic" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6482.jpg?88948" group-title="6 · FILMES E SÉRIES",Sky Atlantic
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527710.ts
-#EXTINF:-1 tvg-id="skycinemaaction.uk" tvg-name="Sky Cinema Action" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6475.jpg?68691" group-title="6 · FILMES E SÉRIES",Sky Cinema Action
+#EXTINF:-1 tvg-id="monepg.sky-entertainment.118753" tvg-name="Sky Cinema Action" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6475.jpg?68691" group-title="6 · FILMES E SÉRIES",Sky Cinema Action
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1328838.ts
 #EXTINF:-1 tvg-id="monepg.sky-entertainment.118752" tvg-name="Sky Cinema Family" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12184.jpg?81084" group-title="6 · FILMES E SÉRIES",Sky Cinema Family
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/639197.ts
@@ -236,7 +236,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1525674.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162171.ts
 #EXTINF:-1 tvg-id="BET.us12" tvg-name="BET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="7 · ENTRETENIMENTO",BET
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163254.ts
-#EXTINF:-1 tvg-id="bravo.ca" tvg-name="Bravo" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="7 · ENTRETENIMENTO",Bravo
+#EXTINF:-1 tvg-id="Bravo.us12" tvg-name="Bravo" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="7 · ENTRETENIMENTO",Bravo
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163230.ts
 #EXTINF:-1 tvg-id="cmt.ca" tvg-name="CMT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="7 · ENTRETENIMENTO",CMT
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163173.ts
@@ -268,7 +268,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162980.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162975.ts
 #EXTINF:-1 tvg-id="monepg.itvx.119079" tvg-name="ITV1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12019.jpg?8392" group-title="7 · ENTRETENIMENTO",ITV1
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162104.ts
-#EXTINF:-1 tvg-id="monepg.itvx.119080" tvg-name="ITV2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12020.jpg?96832" group-title="7 · ENTRETENIMENTO",ITV2
+#EXTINF:-1 tvg-id="monepg.tv-guide.118524" tvg-name="ITV2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12020.jpg?96832" group-title="7 · ENTRETENIMENTO",ITV2
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162106.ts
 #EXTINF:-1 tvg-id="monepg.tv-guide.119407" tvg-name="Investigation Discovery" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="7 · ENTRETENIMENTO",Investigation Discovery
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162942.ts
@@ -430,7 +430,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2096328.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2096327.ts
 #EXTINF:-1 tvg-id="ESPNDeportes.us12" tvg-name="ESPN Deportes" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",ESPN Deportes
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163094.ts
-#EXTINF:-1 tvg-id="espnnews.us" tvg-name="ESPN News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",ESPN News
+#EXTINF:-1 tvg-id="ESPNEWS.us12" tvg-name="ESPN News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",ESPN News
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163092.ts
 #EXTINF:-1 tvg-id="ESPNU.us12" tvg-name="ESPN U" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",ESPN U
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163091.ts
@@ -438,9 +438,9 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163091.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290304.ts
 #EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX Sports" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="HUB",FOX Sports
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162004.ts
-#EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FOX Sports 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",FOX Sports 1
+#EXTINF:-1 tvg-id="FoxSports1.us12" tvg-name="FOX Sports 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",FOX Sports 1
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163036.ts
-#EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FOX Sports 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",FOX Sports 2
+#EXTINF:-1 tvg-id="FoxSports2.us12" tvg-name="FOX Sports 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",FOX Sports 2
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2163035.ts
 #EXTINF:-1 tvg-id="FoxSports2(FOXS2).co" tvg-name="FOX Sports 2" tvg-logo="http://51.158.145.100/picons/logos/LATINO/FOX-SPORTS-2.png" group-title="HUB",FOX Sports 2
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2096291.ts
@@ -692,7 +692,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527623.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527639.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118887" tvg-name="Sky Sports Mix" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12262.jpg?14409" group-title="HUB",Sky Sports Mix
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527621.ts
-#EXTINF:-1 tvg-id="monepg.tv-guide.118722" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="HUB",Sky Sports News
+#EXTINF:-1 tvg-id="monepg.sky-sports.118878" tvg-name="Sky Sports News" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?8611" group-title="HUB",Sky Sports News
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290243.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118888" tvg-name="Sky Sports Plus" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7872.jpg?68905" group-title="HUB",Sky Sports Plus
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290231.ts
@@ -704,7 +704,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527631.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1527629.ts
 #EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",SportsGrid
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162676.ts
-#EXTINF:-1 tvg-id="Stadium.us12" tvg-name="Stadium" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="HUB",Stadium
+#EXTINF:-1 tvg-id="stadium.us" tvg-name="Stadium" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="HUB",Stadium
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1536445.ts
 #EXTINF:-1 tvg-id="917" tvg-name="TNT Sports" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1070.png?40482" group-title="HUB",TNT Sports
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/609659.ts
@@ -718,7 +718,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290335.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290334.ts
 #EXTINF:-1 tvg-id="TUDN.us" tvg-name="TUDN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="HUB",TUDN
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161767.ts
-#EXTINF:-1 tvg-id="TennisChannel.us12" tvg-name="Tennis Channel" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",Tennis Channel
+#EXTINF:-1 tvg-id="TennisChannelHD(TENISHD).us1" tvg-name="Tennis Channel" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/15462.png?ver=40602" group-title="HUB",Tennis Channel
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162616.ts
 #EXTINF:-1 tvg-id="" tvg-name="Tigo Sports" tvg-logo="http://picons.cmshulk.com/picons/logos/TIGO-SPORTS.png" group-title="HUB",Tigo Sports
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/609563.ts
@@ -750,7 +750,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/325024.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/325904.ts
 #EXTINF:-1 tvg-id="Boomerang.us12" tvg-name="Boomerang (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",Boomerang (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162095.ts
-#EXTINF:-1 tvg-id="bravo.ca" tvg-name="Bravo (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",Bravo (ALT)
+#EXTINF:-1 tvg-id="Bravo.us12" tvg-name="Bravo (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",Bravo (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162093.ts
 #EXTINF:-1 tvg-id="wcbs.us" tvg-name="CBS 2 New York (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13622.png?ver=58093" group-title="BACKUP",CBS 2 New York (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/429909.ts
@@ -798,7 +798,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162021.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2095581.ts
 #EXTINF:-1 tvg-id="ESPN3(ESPN3).co" tvg-name="ESPN 3 (ALT)" tvg-logo="http://picons.cmshulk.com/picons/552835.png" group-title="BACKUP",ESPN 3 (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2095580.ts
-#EXTINF:-1 tvg-id="espnnews.us" tvg-name="ESPN News (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",ESPN News (ALT)
+#EXTINF:-1 tvg-id="ESPNEWS.us12" tvg-name="ESPN News (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",ESPN News (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162019.ts
 #EXTINF:-1 tvg-id="ESPNU.us12" tvg-name="ESPN U (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",ESPN U (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162018.ts
@@ -806,9 +806,9 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162018.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1536774.ts
 #EXTINF:-1 tvg-id="foxsports.us" tvg-name="FOX Sports (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14331.png?ver=69659" group-title="BACKUP",FOX Sports (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1476388.ts
-#EXTINF:-1 tvg-id="foxsports1.us" tvg-name="FOX Sports 1 (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",FOX Sports 1 (ALT)
+#EXTINF:-1 tvg-id="FoxSports1.us12" tvg-name="FOX Sports 1 (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",FOX Sports 1 (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162003.ts
-#EXTINF:-1 tvg-id="foxsports2.us" tvg-name="FOX Sports 2 (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",FOX Sports 2 (ALT)
+#EXTINF:-1 tvg-id="FoxSports2.us12" tvg-name="FOX Sports 2 (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",FOX Sports 2 (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162002.ts
 #EXTINF:-1 tvg-id="FoxSports2(FOXS2).co" tvg-name="FOX Sports 2 (ALT)" tvg-logo="http://picons.cmshulk.com/picons/552847.png" group-title="BACKUP",FOX Sports 2 (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2095573.ts
@@ -912,7 +912,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161843.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161840.ts
 #EXTINF:-1 tvg-id="monepg.tv-guide.118706" tvg-name="Sky Atlantic (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6482.jpg?96615" group-title="BACKUP",Sky Atlantic (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/639185.ts
-#EXTINF:-1 tvg-id="skycinemaaction.uk" tvg-name="Sky Cinema Action (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6473.jpg?42109" group-title="BACKUP",Sky Cinema Action (ALT)
+#EXTINF:-1 tvg-id="monepg.sky-entertainment.118753" tvg-name="Sky Cinema Action (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6473.jpg?42109" group-title="BACKUP",Sky Cinema Action (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162329.ts
 #EXTINF:-1 tvg-id="skycinemahits.uk" tvg-name="Sky Cinema Hits (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12176.png?61071" group-title="BACKUP",Sky Cinema Hits (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/639199.ts
@@ -942,7 +942,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290234.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290241.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118887" tvg-name="Sky Sports Mix (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12262.jpg?14889" group-title="BACKUP",Sky Sports Mix (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1290238.ts
-#EXTINF:-1 tvg-id="monepg.tv-guide.118722" tvg-name="Sky Sports News (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?36647" group-title="BACKUP",Sky Sports News (ALT)
+#EXTINF:-1 tvg-id="monepg.sky-sports.118878" tvg-name="Sky Sports News (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?36647" group-title="BACKUP",Sky Sports News (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/588037.ts
 #EXTINF:-1 tvg-id="monepg.sky-sports.118888" tvg-name="Sky Sports Plus (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7872.jpg?50086" group-title="BACKUP",Sky Sports Plus (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/588042.ts
@@ -958,7 +958,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/162255.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/325877.ts
 #EXTINF:-1 tvg-id="SportsGrid.us" tvg-name="SportsGrid (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13797.png?ver=39230" group-title="BACKUP",SportsGrid (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1536446.ts
-#EXTINF:-1 tvg-id="Stadium.us12" tvg-name="Stadium (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1873.png?36886" group-title="BACKUP",Stadium (ALT)
+#EXTINF:-1 tvg-id="stadium.us" tvg-name="Stadium (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1873.png?36886" group-title="BACKUP",Stadium (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/325054.ts
 #EXTINF:-1 tvg-id="Starz.us12" tvg-name="Starz (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14331.png?ver=69659" group-title="BACKUP",Starz (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1476133.ts
@@ -990,7 +990,7 @@ http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2095510.ts
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/351803.ts
 #EXTINF:-1 tvg-id="TeenNick.us12" tvg-name="TeenNick (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",TeenNick (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161798.ts
-#EXTINF:-1 tvg-id="TennisChannel.us12" tvg-name="Tennis Channel (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",Tennis Channel (ALT)
+#EXTINF:-1 tvg-id="TennisChannelHD(TENISHD).us1" tvg-name="Tennis Channel (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="BACKUP",Tennis Channel (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2161797.ts
 #EXTINF:-1 tvg-id="TheWeatherChannel.us12" tvg-name="The Weather Channel (ALT)" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9935.jpg?18630" group-title="BACKUP",The Weather Channel (ALT)
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/325787.ts
