@@ -1,8 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Everton x Arsenal" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Everton x Arsenal
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
-#EXTINF:-1 tvg-id="" tvg-name="Tottenham x Charlton Athletic" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Tottenham x Charlton Athletic
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
 #EXTINF:-1 tvg-id="" tvg-name="Udinese x Frosinone" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Udinese x Frosinone
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501734.ts
 #EXTINF:-1 tvg-id="" tvg-name="Bolton Wanderers x Wrexham" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Bolton Wanderers x Wrexham
