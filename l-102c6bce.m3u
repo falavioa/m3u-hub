@@ -1,4 +1,26 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="Preston North End x Middlesbrough" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Preston North End x Middlesbrough
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113614.ts
+#EXTINF:-1 tvg-id="" tvg-name="Stoke City x West Bromwich Albion" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Stoke City x West Bromwich Albion
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113618.ts
+#EXTINF:-1 tvg-id="" tvg-name="Chesterfield x Grimsby Town" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13711.png?ver=11345" group-title="0 · JOGOS DO DIA",Chesterfield x Grimsby Town
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113631.ts
+#EXTINF:-1 tvg-id="" tvg-name="Chelsea x London City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Chelsea x London City
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501734.ts
+#EXTINF:-1 tvg-id="" tvg-name="Cagliari x Venezia" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Cagliari x Venezia
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501733.ts
+#EXTINF:-1 tvg-id="" tvg-name="Wolves x Millwall" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wolves x Millwall
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113611.ts
+#EXTINF:-1 tvg-id="" tvg-name="Charlton Athletic x Swansea City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Charlton Athletic x Swansea City
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113607.ts
+#EXTINF:-1 tvg-id="" tvg-name="Sheffield United x Burnley" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Sheffield United x Burnley
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113616.ts
+#EXTINF:-1 tvg-id="" tvg-name="Cardiff City x Southampton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Cardiff City x Southampton
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113606.ts
+#EXTINF:-1 tvg-id="" tvg-name="Lecce x Sassuolo" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Lecce x Sassuolo
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501727.ts
+#EXTINF:-1 tvg-id="" tvg-name="Como x Bologna" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Como x Bologna
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501726.ts
 # lista curada US/UK/LATAM — gerada em 11/12/2026 19:03
 #EXTINF:-1 tvg-id="CBSSportsNetwork.us12" tvg-name="CBS Sports Network" tvg-chno="1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="1 · TOP",CBS Sports Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162087.ts
