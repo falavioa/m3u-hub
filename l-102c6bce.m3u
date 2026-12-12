@@ -1,10 +1,16 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
 #EXTINF:-1 tvg-id="" tvg-name="Preston North End x Middlesbrough" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Preston North End x Middlesbrough
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113614.ts
+#EXTINF:-1 tvg-id="" tvg-name="Preston North End x Middlesbrough [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Preston North End x Middlesbrough [clube]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113610.ts
 #EXTINF:-1 tvg-id="" tvg-name="Stoke City x West Bromwich Albion" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Stoke City x West Bromwich Albion
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113618.ts
+#EXTINF:-1 tvg-id="" tvg-name="Stoke City x West Bromwich Albion [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Stoke City x West Bromwich Albion [clube]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113621.ts
 #EXTINF:-1 tvg-id="" tvg-name="Chesterfield x Grimsby Town" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13711.png?ver=11345" group-title="0 · JOGOS DO DIA",Chesterfield x Grimsby Town
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113631.ts
+#EXTINF:-1 tvg-id="" tvg-name="Chesterfield x Grimsby Town [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13711.png?ver=11345" group-title="0 · JOGOS DO DIA",Chesterfield x Grimsby Town [clube]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113638.ts
 #EXTINF:-1 tvg-id="" tvg-name="Chelsea x London City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Chelsea x London City
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501734.ts
 #EXTINF:-1 tvg-id="" tvg-name="Cagliari x Venezia" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Cagliari x Venezia
