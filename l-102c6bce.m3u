@@ -1,22 +1,14 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Lazio x Roma" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Lazio x Roma
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
-#EXTINF:-1 tvg-id="" tvg-name="Man United x Brighton" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Man United x Brighton
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
-#EXTINF:-1 tvg-id="" tvg-name="West Ham United x Aston Villa" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",West Ham United x Aston Villa
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
 #EXTINF:-1 tvg-id="" tvg-name="Inter x Torino" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Inter x Torino
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501734.ts
 #EXTINF:-1 tvg-id="" tvg-name="Lincoln City x Norwich City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Lincoln City x Norwich City
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113609.ts
 #EXTINF:-1 tvg-id="" tvg-name="Lincoln City x Norwich City [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Lincoln City x Norwich City [clube]
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113612.ts
-#EXTINF:-1 tvg-id="" tvg-name="Crystal Palace x Man City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Crystal Palace x Man City
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501732.ts
 #EXTINF:-1 tvg-id="" tvg-name="Birmingham City x Liverpool" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Birmingham City x Liverpool
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113602.ts
-#EXTINF:-1 tvg-id="" tvg-name="Hibernian x Rangers" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13787.png?ver=45273" group-title="0 · JOGOS DO DIA",Hibernian x Rangers
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/912039.ts
+#EXTINF:-1 tvg-id="" tvg-name="Birmingham City x Liverpool [P+]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Birmingham City x Liverpool [P+]
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501731.ts
 #EXTINF:-1 tvg-id="" tvg-name="Parma x Fiorentina" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Parma x Fiorentina
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501729.ts
 #EXTINF:-1 tvg-id="" tvg-name="Napoli x Milan" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Napoli x Milan
