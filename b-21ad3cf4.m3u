@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="Jogos de Hoje" tvg-logo="http://lgfp.one/NMY2" group-title="0 · JOGOS DO DIA",Jogos de Hoje
+http://ftspl26.com/live/falavioa/xu1577/300155.ts
 #EXTINF:-1 tvg-id="" tvg-name="00:00 - NBA Pelicans x Lakers" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",00:00 - NBA Pelicans x Lakers
 http://ftspl26.com/live/falavioa/xu1577/312846.ts
 #EXTINF:-1 tvg-id="" tvg-name="21:00 - NBA 76ers x Magic" tvg-logo="http://lgfp.one/OWI5" group-title="0 · JOGOS DO DIA",21:00 - NBA 76ers x Magic
@@ -53,7 +55,7 @@ http://ftspl26.com/live/falavioa/xu1577/286928.ts
 http://ftspl26.com/live/falavioa/xu1577/123574.ts
 #EXTINF:-1 tvg-id="TV Cultura" tvg-name="TV Cultura" tvg-logo="http://lgfp.one/AGR" group-title="1 · ABERTOS",TV Cultura
 http://ftspl26.com/live/falavioa/xu1577/47.ts
-#EXTINF:-1 tvg-id="TV Brasil HD" tvg-name="TV Brasil" tvg-logo="http://lgfp.one/UXV6" group-title="1 · ABERTOS",TV Brasil
+#EXTINF:-1 tvg-id="TV Brasil" tvg-name="TV Brasil" tvg-logo="http://lgfp.one/UXV6" group-title="1 · ABERTOS",TV Brasil
 http://ftspl26.com/live/falavioa/xu1577/329751.ts
 #EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV!" tvg-logo="http://lgfp.one/AGS" group-title="1 · ABERTOS",RedeTV!
 http://ftspl26.com/live/falavioa/xu1577/48.ts
@@ -105,7 +107,7 @@ http://ftspl26.com/live/falavioa/xu1577/329730.ts
 http://ftspl26.com/live/falavioa/xu1577/524.ts
 #EXTINF:-1 tvg-id="" tvg-name="Premiere Mosaico" tvg-logo="http://lgfp.one/AXJ" group-title="2 · ESPORTE",Premiere Mosaico
 http://ftspl26.com/live/falavioa/xu1577/333838.ts
-#EXTINF:-1 tvg-id="Combate" tvg-name="Combate" tvg-logo="http://lgfp.one/ANZ" group-title="2 · ESPORTE",Combate
+#EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate" tvg-logo="http://lgfp.one/ANZ" group-title="2 · ESPORTE",Combate
 http://ftspl26.com/live/falavioa/xu1577/249.ts
 #EXTINF:-1 tvg-id="" tvg-name="Canal GOAT" tvg-logo="http://lgfp.one/ORP4" group-title="2 · ESPORTE",Canal GOAT
 http://ftspl26.com/live/falavioa/xu1577/246835.ts
@@ -245,7 +247,7 @@ http://ftspl26.com/live/falavioa/xu1577/282.ts
 http://ftspl26.com/live/falavioa/xu1577/285.ts
 #EXTINF:-1 tvg-id="TCM" tvg-name="TCM" tvg-logo="http://lgfp.one/ARF" group-title="4 · FILMES E SÉRIES",TCM
 http://ftspl26.com/live/falavioa/xu1577/331447.ts
-#EXTINF:-1 tvg-id="Film & Arts" tvg-name="Film&Arts" tvg-logo="http://lgfp.one/JYY5" group-title="4 · FILMES E SÉRIES",Film&Arts
+#EXTINF:-1 tvg-id="Film & Arts HD" tvg-name="Film&Arts" tvg-logo="http://lgfp.one/JYY5" group-title="4 · FILMES E SÉRIES",Film&Arts
 http://ftspl26.com/live/falavioa/xu1577/134867.ts
 #EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax" tvg-logo="http://lgfp.one/AOY" group-title="4 · FILMES E SÉRIES",Cinemax
 http://ftspl26.com/live/falavioa/xu1577/275.ts
@@ -255,7 +257,7 @@ http://ftspl26.com/live/falavioa/xu1577/300930.ts
 http://ftspl26.com/live/falavioa/xu1577/293.ts
 #EXTINF:-1 tvg-id="TruTV" tvg-name="TruTV" tvg-logo="http://lgfp.one/WEQ1" group-title="4 · FILMES E SÉRIES",TruTV
 http://ftspl26.com/live/falavioa/xu1577/430971.ts
-#EXTINF:-1 tvg-id="Lifetime" tvg-name="Lifetime" tvg-logo="http://lgfp.one/APD" group-title="4 · FILMES E SÉRIES",Lifetime
+#EXTINF:-1 tvg-id="Lifetime HD" tvg-name="Lifetime" tvg-logo="http://lgfp.one/APD" group-title="4 · FILMES E SÉRIES",Lifetime
 http://ftspl26.com/live/falavioa/xu1577/280.ts
 #EXTINF:-1 tvg-id="" tvg-name="Playpoca Filmes" tvg-logo="" group-title="4 · FILMES E SÉRIES",Playpoca Filmes
 http://ftspl26.com/live/falavioa/xu1577/357758.ts
@@ -327,7 +329,7 @@ http://ftspl26.com/live/falavioa/xu1577/358317.ts
 http://ftspl26.com/live/falavioa/xu1577/357595.ts
 #EXTINF:-1 tvg-id="" tvg-name="Play Kids" tvg-logo="http://lgfp.one/QCY3" group-title="6 · INFANTIL",Play Kids
 http://ftspl26.com/live/falavioa/xu1577/333103.ts
-#EXTINF:-1 tvg-id="ZooMoo" tvg-name="ZooMoo" tvg-logo="http://lgfp.one/UJO2" group-title="6 · INFANTIL",ZooMoo
+#EXTINF:-1 tvg-id="Zoomoo" tvg-name="ZooMoo" tvg-logo="http://lgfp.one/UJO2" group-title="6 · INFANTIL",ZooMoo
 http://ftspl26.com/live/falavioa/xu1577/407762.ts
 #EXTINF:-1 tvg-id="DumDum" tvg-name="DumDum" tvg-logo="http://lgfp.one/WJI" group-title="6 · INFANTIL",DumDum
 http://ftspl26.com/live/falavioa/xu1577/108988.ts
@@ -391,7 +393,7 @@ http://ftspl26.com/live/falavioa/xu1577/123576.ts
 http://ftspl26.com/live/falavioa/xu1577/123575.ts
 #EXTINF:-1 tvg-id="TV Cultura" tvg-name="TV Cultura (alt)" tvg-logo="http://lgfp.one/AHI" group-title="HUB",TV Cultura (alt)
 http://ftspl26.com/live/falavioa/xu1577/64.ts
-#EXTINF:-1 tvg-id="TV Brasil HD" tvg-name="TV Brasil (alt)" tvg-logo="http://lgfp.one/QAZ3" group-title="HUB",TV Brasil (alt)
+#EXTINF:-1 tvg-id="TV Brasil" tvg-name="TV Brasil (alt)" tvg-logo="http://lgfp.one/QAZ3" group-title="HUB",TV Brasil (alt)
 http://ftspl26.com/live/falavioa/xu1577/330696.ts
 #EXTINF:-1 tvg-id="RedeTV!" tvg-name="RedeTV! (alt)" tvg-logo="http://lgfp.one/VAZ" group-title="HUB",RedeTV! (alt)
 http://ftspl26.com/live/falavioa/xu1577/30180.ts
@@ -435,7 +437,7 @@ http://ftspl26.com/live/falavioa/xu1577/30290.ts
 http://ftspl26.com/live/falavioa/xu1577/329731.ts
 #EXTINF:-1 tvg-id="Premiere Clubes" tvg-name="Premiere Clubes (alt)" tvg-logo="http://lgfp.one/VTA" group-title="HUB",Premiere Clubes (alt)
 http://ftspl26.com/live/falavioa/xu1577/30287.ts
-#EXTINF:-1 tvg-id="Combate" tvg-name="Combate (alt)" tvg-logo="http://lgfp.one/WJZ" group-title="HUB",Combate (alt)
+#EXTINF:-1 tvg-id="Combate.br" tvg-name="Combate (alt)" tvg-logo="http://lgfp.one/WJZ" group-title="HUB",Combate (alt)
 http://ftspl26.com/live/falavioa/xu1577/30276.ts
 #EXTINF:-1 tvg-id="" tvg-name="Canal GOAT (alt)" tvg-logo="http://lgfp.one/ORP3" group-title="HUB",Canal GOAT (alt)
 http://ftspl26.com/live/falavioa/xu1577/246834.ts
@@ -527,7 +529,7 @@ http://ftspl26.com/live/falavioa/xu1577/30214.ts
 http://ftspl26.com/live/falavioa/xu1577/30223.ts
 #EXTINF:-1 tvg-id="TCM" tvg-name="TCM (alt)" tvg-logo="http://lgfp.one/ARF" group-title="HUB",TCM (alt)
 http://ftspl26.com/live/falavioa/xu1577/339.ts
-#EXTINF:-1 tvg-id="Film & Arts" tvg-name="Film&Arts (alt)" tvg-logo="http://lgfp.one/JYY5" group-title="HUB",Film&Arts (alt)
+#EXTINF:-1 tvg-id="Film & Arts HD" tvg-name="Film&Arts (alt)" tvg-logo="http://lgfp.one/JYY5" group-title="HUB",Film&Arts (alt)
 http://ftspl26.com/live/falavioa/xu1577/333842.ts
 #EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax (alt)" tvg-logo="http://lgfp.one/WHB" group-title="HUB",Cinemax (alt)
 http://ftspl26.com/live/falavioa/xu1577/30215.ts
@@ -535,7 +537,7 @@ http://ftspl26.com/live/falavioa/xu1577/30215.ts
 http://ftspl26.com/live/falavioa/xu1577/300931.ts
 #EXTINF:-1 tvg-id="A&E" tvg-name="A&E (alt)" tvg-logo="http://lgfp.one/WHI" group-title="HUB",A&E (alt)
 http://ftspl26.com/live/falavioa/xu1577/30227.ts
-#EXTINF:-1 tvg-id="Lifetime" tvg-name="Lifetime (alt)" tvg-logo="http://lgfp.one/WJO" group-title="HUB",Lifetime (alt)
+#EXTINF:-1 tvg-id="Lifetime HD" tvg-name="Lifetime (alt)" tvg-logo="http://lgfp.one/WJO" group-title="HUB",Lifetime (alt)
 http://ftspl26.com/live/falavioa/xu1577/30217.ts
 #EXTINF:-1 tvg-id="Multishow" tvg-name="Multishow (alt)" tvg-logo="http://lgfp.one/VAM" group-title="HUB",Multishow (alt)
 http://ftspl26.com/live/falavioa/xu1577/30173.ts
