@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Man City x Bradford City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13712.png?ver=16566" group-title="0 · JOGOS DO DIA",Man City x Bradford City
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113655.ts
 #EXTINF:-1 tvg-id="" tvg-name="Doncaster Rovers x Oxford United" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13712.png?ver=16566" group-title="0 · JOGOS DO DIA",Doncaster Rovers x Oxford United
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113659.ts
 #EXTINF:-1 tvg-id="" tvg-name="Bologna x Palermo" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Bologna x Palermo
