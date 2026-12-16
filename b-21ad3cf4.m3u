@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Manchester City x Bradford City" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",17:00 - Manchester City x Bradford City
+#EXTINF:-1 tvg-id="" tvg-name="13:00 - PSG x Mamelodi Sundowns" tvg-logo="https://yt3.googleusercontent.com/OKQQ3T6Osx6C8s4w2AGNdz7P1TKLBe37hRM09FtQJjRVL0SQEfchLeyF3Lg3tmorq3vYJiU-wu8=s900-c-k-c0x00ffffff-no-rj" group-title="0 · JOGOS DO DIA",13:00 - PSG x Mamelodi Sundowns
 http://ftspl26.com/live/falavioa/xu1577/312856.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Zaragoza x Barcelona" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",17:00 - Zaragoza x Barcelona
-http://ftspl26.com/live/falavioa/xu1577/312854.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
