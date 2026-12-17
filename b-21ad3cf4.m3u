@@ -1,14 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="13:00 - PSG x Mamelodi Sundowns" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",13:00 - PSG x Mamelodi Sundowns
-http://ftspl26.com/live/falavioa/xu1577/312856.ts
-#EXTINF:-1 tvg-id="" tvg-name="15:00 - Reus x Real Sociedad" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",15:00 - Reus x Real Sociedad
-http://ftspl26.com/live/falavioa/xu1577/312848.ts
-#EXTINF:-1 tvg-id="" tvg-name="16:30 - Crystal Palace x Sunderland" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",16:30 - Crystal Palace x Sunderland
-http://ftspl26.com/live/falavioa/xu1577/312850.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Liverpool x Bournemouth" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",17:00 - Liverpool x Bournemouth
-http://ftspl26.com/live/falavioa/xu1577/312854.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Napoli x Fiorentina" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",17:00 - Napoli x Fiorentina
-http://ftspl26.com/live/falavioa/xu1577/312852.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
