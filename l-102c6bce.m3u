@@ -1,6 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Frosinone x Lazio" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Frosinone x Lazio
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
 #EXTINF:-1 tvg-id="" tvg-name="Lecce x Inter" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Lecce x Inter
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
 #EXTINF:-1 tvg-id="" tvg-name="Cambridge United x Stevenage" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13712.png?ver=16566" group-title="0 · JOGOS DO DIA",Cambridge United x Stevenage
