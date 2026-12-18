@@ -1,16 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Ajax x Getafe" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",17:00 - Ajax x Getafe
-http://ftspl26.com/live/falavioa/xu1577/312852.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Estrela Vermelha x Trabzonspor" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",17:00 - Estrela Vermelha x Trabzonspor
-http://ftspl26.com/live/falavioa/xu1577/312848.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Fleetwood Town x Everton" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",17:00 - Fleetwood Town x Everton
-http://ftspl26.com/live/falavioa/xu1577/312846.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Granada x Athletic Bilbao" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",17:00 - Granada x Athletic Bilbao
-http://ftspl26.com/live/falavioa/xu1577/312854.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Panathinaikos x Brighton" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",17:00 - Panathinaikos x Brighton
-http://ftspl26.com/live/falavioa/xu1577/312850.ts
-#EXTINF:-1 tvg-id="" tvg-name="17:00 - Real Ávila x Real Madrid" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",17:00 - Real Ávila x Real Madrid
-http://ftspl26.com/live/falavioa/xu1577/312856.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
