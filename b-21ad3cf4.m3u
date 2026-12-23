@@ -1,4 +1,26 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="13:00 - Al Ahli x Al Nassr" tvg-logo="http://lgfp.one/OWI2" group-title="0 · JOGOS DO DIA",13:00 - Al Ahli x Al Nassr
+http://ftspl26.com/live/falavioa/xu1577/312844.ts
+#EXTINF:-1 tvg-id="" tvg-name="15:30 - Sport x Piripiri-PI" tvg-logo="http://lgfp.one/OWI4" group-title="0 · JOGOS DO DIA",15:30 - Sport x Piripiri-PI
+http://ftspl26.com/live/falavioa/xu1577/312846.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 - NBA Cavaliers x Wizards" tvg-logo="http://lgfp.one/OWI7" group-title="0 · JOGOS DO DIA",21:00 - NBA Cavaliers x Wizards
+http://ftspl26.com/live/falavioa/xu1577/312849.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 - NBA Hornets x Magic" tvg-logo="http://lgfp.one/OWI5" group-title="0 · JOGOS DO DIA",21:00 - NBA Hornets x Magic
+http://ftspl26.com/live/falavioa/xu1577/312847.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:00 - NBA Pistons x Hawks" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",21:00 - NBA Pistons x Hawks
+http://ftspl26.com/live/falavioa/xu1577/312850.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - NBA Bulls x Heat" tvg-logo="http://lgfp.one/OWI9" group-title="0 · JOGOS DO DIA",21:30 - NBA Bulls x Heat
+http://ftspl26.com/live/falavioa/xu1577/312851.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - NBA Jazz x Knicks" tvg-logo="http://lgfp.one/OWJ2" group-title="0 · JOGOS DO DIA",21:30 - NBA Jazz x Knicks
+http://ftspl26.com/live/falavioa/xu1577/312854.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - NBA Spurs x Nets" tvg-logo="http://lgfp.one/OWJ1" group-title="0 · JOGOS DO DIA",21:30 - NBA Spurs x Nets
+http://ftspl26.com/live/falavioa/xu1577/312853.ts
+#EXTINF:-1 tvg-id="" tvg-name="21:30 - NBA Trail Blazers x Celtics" tvg-logo="http://lgfp.one/OWJ0" group-title="0 · JOGOS DO DIA",21:30 - NBA Trail Blazers x Celtics
+http://ftspl26.com/live/falavioa/xu1577/312852.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Thunder x Pelicans" tvg-logo="http://lgfp.one/OWJ4" group-title="0 · JOGOS DO DIA",22:00 - NBA Thunder x Pelicans
+http://ftspl26.com/live/falavioa/xu1577/312856.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Timberwolves x Bucks" tvg-logo="http://lgfp.one/OWJ3" group-title="0 · JOGOS DO DIA",22:00 - NBA Timberwolves x Bucks
+http://ftspl26.com/live/falavioa/xu1577/312855.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
