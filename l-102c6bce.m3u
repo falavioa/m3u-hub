@@ -1,30 +1,6 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Wrexham x Blackburn Rovers" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wrexham x Blackburn Rovers
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113624.ts
-#EXTINF:-1 tvg-id="" tvg-name="Wrexham x Blackburn Rovers [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Wrexham x Blackburn Rovers [clube]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113603.ts
-#EXTINF:-1 tvg-id="" tvg-name="Middlesbrough x Bolton Wanderers" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Middlesbrough x Bolton Wanderers
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113610.ts
-#EXTINF:-1 tvg-id="" tvg-name="Middlesbrough x Bolton Wanderers [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Middlesbrough x Bolton Wanderers [clube]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113604.ts
-#EXTINF:-1 tvg-id="" tvg-name="Watford x Wolves" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Watford x Wolves
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113620.ts
-#EXTINF:-1 tvg-id="" tvg-name="Swansea City x Queens Park Rangers" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Swansea City x Queens Park Rangers
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113619.ts
-#EXTINF:-1 tvg-id="" tvg-name="Swansea City x Queens Park Rangers [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Swansea City x Queens Park Rangers [clube]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113615.ts
-#EXTINF:-1 tvg-id="" tvg-name="Burnley x Lincoln City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Burnley x Lincoln City
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113625.ts
-#EXTINF:-1 tvg-id="" tvg-name="Burnley x Lincoln City [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Burnley x Lincoln City [clube]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113609.ts
-#EXTINF:-1 tvg-id="" tvg-name="Birmingham City x Cardiff City" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Birmingham City x Cardiff City
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113602.ts
-#EXTINF:-1 tvg-id="" tvg-name="Birmingham City x Cardiff City [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Birmingham City x Cardiff City [clube]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113606.ts
-#EXTINF:-1 tvg-id="" tvg-name="Southampton x West Ham United" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Southampton x West Ham United
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113617.ts
-#EXTINF:-1 tvg-id="" tvg-name="Southampton x West Ham United [clube]" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13713.png?ver=41688" group-title="0 · JOGOS DO DIA",Southampton x West Ham United [clube]
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113622.ts
+#EXTINF:-1 tvg-id="" tvg-name="Dundee United x Celtic" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13787.png?ver=45273" group-title="0 · JOGOS DO DIA",Dundee United x Celtic
+http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/912036.ts
 # lista curada US/UK/LATAM — gerada em 28/12/2026 09:20
 #EXTINF:-1 tvg-id="CBSSportsNetwork.us12" tvg-name="CBS Sports Network" tvg-chno="1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14619.PNG?ver=83605" group-title="1 · TOP",CBS Sports Network
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2162087.ts
