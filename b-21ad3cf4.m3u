@@ -1,4 +1,22 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/eb-3a744128.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="15:00 - NBA Spurs x Hornets" tvg-logo="http://lgfp.one/OWI6" group-title="0 · JOGOS DO DIA",15:00 - NBA Spurs x Hornets
+http://ftspl26.com/live/falavioa/xu1577/312848.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:00 - NBA Bucks x Hawks" tvg-logo="http://lgfp.one/OWI9" group-title="0 · JOGOS DO DIA",17:00 - NBA Bucks x Hawks
+http://ftspl26.com/live/falavioa/xu1577/312851.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:00 - NBA Clippers x Cavaliers" tvg-logo="http://lgfp.one/OWI8" group-title="0 · JOGOS DO DIA",17:00 - NBA Clippers x Cavaliers
+http://ftspl26.com/live/falavioa/xu1577/312850.ts
+#EXTINF:-1 tvg-id="" tvg-name="17:00 - NBA Magic x Pacers" tvg-logo="http://lgfp.one/OWI7" group-title="0 · JOGOS DO DIA",17:00 - NBA Magic x Pacers
+http://ftspl26.com/live/falavioa/xu1577/312849.ts
+#EXTINF:-1 tvg-id="" tvg-name="18:00 - NBA Nuggets x Timberwolves" tvg-logo="http://lgfp.one/OWJ0-1798180215" group-title="0 · JOGOS DO DIA",18:00 - NBA Nuggets x Timberwolves
+http://ftspl26.com/live/falavioa/xu1577/312852.ts
+#EXTINF:-1 tvg-id="" tvg-name="20:00 - NBA Nets x Kings" tvg-logo="http://lgfp.one/OWJ1-1798180212" group-title="0 · JOGOS DO DIA",20:00 - NBA Nets x Kings
+http://ftspl26.com/live/falavioa/xu1577/312853.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Heat x Thunder" tvg-logo="http://lgfp.one/OWJ2-1798180208" group-title="0 · JOGOS DO DIA",22:00 - NBA Heat x Thunder
+http://ftspl26.com/live/falavioa/xu1577/312854.ts
+#EXTINF:-1 tvg-id="" tvg-name="22:00 - NBA Lakers x Pelicans" tvg-logo="http://lgfp.one/OWJ3-1798180205" group-title="0 · JOGOS DO DIA",22:00 - NBA Lakers x Pelicans
+http://ftspl26.com/live/falavioa/xu1577/312855.ts
+#EXTINF:-1 tvg-id="" tvg-name="23:00 - NBA Knicks x Suns" tvg-logo="http://lgfp.one/OWJ4-1798353002" group-title="0 · JOGOS DO DIA",23:00 - NBA Knicks x Suns
+http://ftspl26.com/live/falavioa/xu1577/312856.ts
 #EXTINF:-1 tvg-id="Globo SP" tvg-name="Globo SP" tvg-logo="http://lgfp.one/ART" group-title="1 · ABERTOS",Globo SP
 http://ftspl26.com/live/falavioa/xu1577/354.ts
 #EXTINF:-1 tvg-id="Globo RBS TV Poa" tvg-name="Globo RS (RBS POA)" tvg-logo="http://lgfp.one/RUU4" group-title="1 · ABERTOS",Globo RS (RBS POA)
