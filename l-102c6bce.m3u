@@ -1,16 +1,4 @@
 #EXTM3U url-tvg="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz" x-tvg-url="https://falavioa.github.io/m3u-hub/e-99dfd534.xml.gz"
-#EXTINF:-1 tvg-id="" tvg-name="Cagliari x Genoa" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Cagliari x Genoa
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501737.ts
-#EXTINF:-1 tvg-id="" tvg-name="Dundee x Dundee United" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Dundee x Dundee United
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501736.ts
-#EXTINF:-1 tvg-id="" tvg-name="Fiorentina x Lazio" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Fiorentina x Lazio
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501735.ts
-#EXTINF:-1 tvg-id="" tvg-name="Torino x Venezia" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Torino x Venezia
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501734.ts
-#EXTINF:-1 tvg-id="" tvg-name="Plymouth Argyle x Luton Town" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13712.png?ver=16566" group-title="0 · JOGOS DO DIA",Plymouth Argyle x Luton Town
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113669.ts
-#EXTINF:-1 tvg-id="" tvg-name="Northampton Town x Bristol Rovers" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13711.png?ver=11345" group-title="0 · JOGOS DO DIA",Northampton Town x Bristol Rovers
-http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/2113640.ts
 #EXTINF:-1 tvg-id="" tvg-name="Roma x Frosinone" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Roma x Frosinone
 http://tv.business-cdn-8k.com/live/60b1432143/0e2e4f30dc/1501731.ts
 #EXTINF:-1 tvg-id="" tvg-name="Monza x Milan" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2274.jpg?ver=37581" group-title="0 · JOGOS DO DIA",Monza x Milan
